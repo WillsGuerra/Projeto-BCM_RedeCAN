@@ -1,0 +1,18 @@
+# Android
+.gradle/
+**/build/
+local.properties
+*.iml
+.idea/
+
+# ESP-IDF
+**/build/
+**/sdkconfig
+**/sdkconfig.old
+
+# Arquivos compactados
+*.zip
+
+# Sistema
+.DS_Store
+Thumbs.db

@@ -1,0 +1,81 @@
+VERSION ""
+
+
+NS_ : 
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: BCM PCM
+
+
+BO_ 256 PCM_Status: 8 PCM
+ SG_ VelocidadeVeiculo_Status : 16|8@1+ (1,0) [0|255] "km/h" BCM
+
+BO_ 512 BCM_Status: 8 BCM
+ SG_ VelocidadeLimpador_State : 24|8@1+ (0.392156862745098,0) [0|100] "%" Vector__XXX
+ SG_ PiscaAlerta_State : 1|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ DimmerInterno_State : 16|8@1+ (0.392156862745098,0) [0|100] "%" Vector__XXX
+ SG_ SetaDireita_State : 4|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ SetaEsquerda_State : 6|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Farol_State : 2|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ Luminosidade_State : 8|8@1+ (0.392156862745098,0) [0|100] "%" Vector__XXX
+ SG_ TravaPortas_State : 0|1@1+ (1,0) [0|1] "" Vector__XXX
+
+
+
+CM_ BU_ BCM "Body Control Module";
+CM_ BU_ PCM "Powertrain Control Module (layout PCM Final, somente velocidade definida)";
+CM_ SG_ 512 SetaEsquerda_State "0 = Desligada, 1 = Ligada";
+CM_ SG_ 512 Farol_State "0 = OFF, 1 = Lanterna, 2 = Baixo, 3 = Alto";
+CM_ SG_ 512 Luminosidade_State "0% a 100%";
+CM_ SG_ 512 TravaPortas_State "0 = Destravada, 1 = Travada";
+BA_DEF_  "MultiplexExtEnabled" ENUM  "No","Yes";
+BA_DEF_  "BusType" STRING ;
+BA_DEF_ BU_  "NodeLayerModules" STRING ;
+BA_DEF_ BU_  "ECU" STRING ;
+BA_DEF_ BU_  "CANoeJitterMax" INT 0 0;
+BA_DEF_ BU_  "CANoeJitterMin" INT 0 0;
+BA_DEF_ BU_  "CANoeDrift" INT 0 0;
+BA_DEF_ BU_  "CANoeStartDelay" INT 0 0;
+BA_DEF_DEF_  "MultiplexExtEnabled" "No";
+BA_DEF_DEF_  "BusType" "";
+BA_DEF_DEF_  "NodeLayerModules" "";
+BA_DEF_DEF_  "ECU" "";
+BA_DEF_DEF_  "CANoeJitterMax" 0;
+BA_DEF_DEF_  "CANoeJitterMin" 0;
+BA_DEF_DEF_  "CANoeDrift" 0;
+BA_DEF_DEF_  "CANoeStartDelay" 0;
+
+VAL_ 512 TravaPortas_State 0 "Destravada" 1 "Travada" ;
+VAL_ 512 PiscaAlerta_State 0 "Desligado" 1 "Ligado" ;
+VAL_ 512 Farol_State 0 "OFF" 1 "Lanterna" 2 "Baixo" 3 "Alto" ;
+VAL_ 512 SetaDireita_State 0 "Desligada" 1 "Ligada" ;
+VAL_ 512 SetaEsquerda_State 0 "Desligada" 1 "Ligada" ;

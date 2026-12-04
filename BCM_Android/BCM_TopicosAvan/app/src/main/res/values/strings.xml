@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">BCM</string>
+    <string name="bcm_vehicle_monitor">BCM VEHICLE MONITOR</string>
+    <string name="ble">BLE</string>
+    <string name="can_0x100">CAN 0x100</string>
+    <string name="ecu_conectada">● ECU CONECTADA</string>
+
+    <string name="seta_esquerda">Seta esquerda</string>
+    <string name="pisca_alerta">Pisca-alerta</string>
+    <string name="seta_direita">Seta direita</string>
+
+    <string name="velocidade_demo">038</string>
+    <string name="unidade_velocidade">KM/H</string>
+
+    <string name="trava_20">TRAVA &gt;20</string>
+
+    <string name="interna">INTERNA</string>
+    <string name="porcentagem_70">70%</string>
+
+    <string name="ambiente">AMBIENTE</string>
+    <string name="porcentagem_65">65%</string>
+
+    <string name="limpador">LIMPADOR</string>
+    <string name="velocidade_limpador_2">VEL 2 (45%)</string>
+
+    <string name="farois">Faróis</string>
+    <string name="baixo">BAIXO</string>
+
+    <string name="travas">Travas</string>
+    <string name="travada">TRAVADA</string>
+
+    <string name="alarme_sonoro">Alarme sonoro</string>
+    <string name="alarme">ALARME</string>
+
+    <string name="farol">FAROL</string>
+</resources>

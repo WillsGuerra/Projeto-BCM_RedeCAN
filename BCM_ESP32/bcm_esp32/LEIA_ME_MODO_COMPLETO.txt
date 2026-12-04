@@ -1,0 +1,1 @@
+Esta variante da R8 altera somente BCM_RUN_MODE de 0 para 2. O documento LEIA_ME_R8.md descreve os modos originais. A CAN permanece com o mesmo driver e timing; Bluetooth, OLED, PWM e sensores voltam a ser inicializados. O modo 2 transmite 0x200. No CANoe, desative a geracao de 0x200 e envie apenas 0x100. Compilacao e bancada nao validadas nesta variante.
